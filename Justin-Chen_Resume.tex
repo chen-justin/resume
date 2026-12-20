@@ -20,8 +20,6 @@
 \usepackage{tabularx}
 \input{glyphtounicode}
 
-
-
 %----------FONT OPTIONS----------
 % sans-serif
 % \usepackage[sfdefault]{FiraSans}
@@ -32,7 +30,6 @@
 % serif
 % \usepackage{CormorantGaramond}
 % \usepackage{charter}
-
 
 \pagestyle{fancy}
 \fancyhf{} % clear all header and footer fields
@@ -64,45 +61,49 @@
 %-------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
-  \item\small{
+\item\small{
     {#1 \vspace{-2pt}}
   }
 }
 
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & #2 \\
-      \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
+  \vspace{-2pt}
+\item
+  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small#3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-7pt}
 }
 
 \newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textit{\small#1} & \textit{\small #2} \\
+  \end{tabular*}\vspace{-7pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \small#1 & #2 \\
+  \end{tabular*}\vspace{-7pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+\newcommand{\resumeSubHeadingListStart}{
+\begin{itemize}[leftmargin=0.15in, label={}]}
+    \newcommand{\resumeSubHeadingListEnd}{
+\end{itemize}}
+\newcommand{\resumeItemListStart}{
+\begin{itemize}}
+    \newcommand{\resumeItemListEnd}{
+\end{itemize}\vspace{-5pt}}
 
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 
 \begin{document}
 
@@ -113,96 +114,96 @@
 % \end{tabular*}
 
 \begin{center}
-    \textbf{\Huge \scshape Justin Chen} \\ \vspace{1pt}
-    \small 443-604-2058 $|$ \href{mailto:chennickyjustin@gmail.com}{\underline{chennickyjustin@gmail.com}} $|$ 
-    \href{https://linkedin.com/in/chen-justin}{\underline{linkedin.com/in/chen-justin}} $|$
-    \href{https://github.com/chen-justin}{\underline{github.com/chen-justin}} $|$
-    \href{https://www.chenjustin.com}{\underline{www.chenjustin.com}}
+  \textbf{\Huge \scshape Justin Chen} \\ \vspace{1pt}
+  \href{mailto:chennickyjustin@gmail.com}{\underline{chennickyjustin@gmail.com}} $|$
+  \href{https://linkedin.com/in/chen-justin}{\underline{linkedin.com/in/chen-justin}} $|$
+  \href{https://github.com/chen-justin}{\underline{github.com/chen-justin}} $|$
+  \href{https://www.chenjustin.com}{\underline{www.chenjustin.com}}
 \end{center}
-
-
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        Full-stack engineer with 6+ years building real-time, highly available applications for customer service at scale. Front-end focused in React, Next.js, and TypeScript, with hands-on architecture ownership across Spring Boot, Kafka, and AWS.
+    }}
+\end{itemize}
 %-----------EXPERIENCE-----------
 \section{Professional Experience}
-  \resumeSubHeadingListStart
+\resumeSubHeadingListStart
+\resumeSubheading
+{Chewy}{Boston, MA}
+{Software Engineer II - Agent Assist Tooling}{Feb 2024 -- Present}
+\resumeItemListStart
+\resumeItem {Unified Agent Workspace (UAW) — Authored the architecture and technical strategy for UAW, a greenfield, event-driven CRM replacing Oracle Service Cloud for Chewy's \textasciitilde 3,000 customer service agents; now in pilot. Designed the full-stack approach, from server-rendered UI and internal auth integration to real-time event streaming to agents. Stack: Next.js, TypeScript, Server-Sent Events, AppSync, Spring Boot, Kafka, PostgreSQL, EKS.}
+\resumeItem {CAI — Designed and built a secure, highly available chat application behind CAI, Chewy's customer-facing AI assistant, now rolling out to customers, with a real-time architecture built for streaming LLM responses. Stack: Next.js, WebSockets, Valkey, DynamoDB, Kubernetes.}
+\resumeItem {Communicator Panel — Architected and designed a modern, real-time panel that agents use to receive and manage customer contacts routed through Genesys Cloud, Chewy's contact-routing platform. Stack: Vite, Tailwind CSS, WebSockets.}
+\resumeItem {Became a go-to technical voice in design discussions across Agent Assist Tooling, reviewing architecture proposals and guiding front-end direction for new applications.}
+\resumeItem {Helped establish front-end quality practices for new applications: testing with Vitest, React Testing Library, and Playwright; visual regression with Storybook and Chromatic on Chewy's CHIRP component library; and accessibility enforced through linting and screen-reader testing.}
+\resumeItem {Shipped through staged Alpha/Beta/Stable rollouts with feature flags, Dynatrace monitoring, and multi-region replicas with Jenkins-orchestrated failover; built CI/CD pipelines with GitHub Actions and Terraform.}
+\resumeItemListEnd
+\resumeSubSubheading
+{Software Engineer II - Canada Launch Team}{Oct 2022 -- Feb 2024}
+\resumeItemListStart
+\resumeItem {Launched Chewy's first international market, Canada, on schedule as part of a lean cross-functional engineering team; partnered with leadership on estimates and critical-path prioritization.}
+\resumeItem {Authored the technical design for adapting Oracle Service Cloud to the Canadian launch: implemented its Canadian interfaces and designed agent workflows that route US and Canadian contacts separately.}
+\resumeItemListEnd
 
-    \resumeSubheading
-      {Chewy}{Boston, MA}
-      {Software Engineer II - Project 49}{Oct 2022 - Present}
-      \resumeItemListStart
-        \resumeItem {Collaborated in a small team of < 20 engineers to successfully launch first international expansion into Canada.}
-        \resumeItem {Developed and maintained multiple services forked from the original code base.}
-        \resumeItem {Immersed myself in areas normally supported by release, site reliability, and cloud engineering so that I could unblock myself when faced with an issue anywhere in the stack.}
-        \resumeItem {Refined initial requirements and created a technical design document detailing strategy to migrate and adapt existing business processes to support Canadian launch.}
-        \resumeItem {Coordinated with leadership to craft estimates of development and prioritized critical path to meet the project's goals and deadlines.}
-        \resumeItem {Onboarded and oversaw two contractors brought on in the middle of the project and delegated appropriate sprint tasks. Planned and coordinated releases for features necessary for initial go-live.}
-      \resumeItemListEnd
-      
-% -----------Multiple Positions Heading-----------
-    \resumeSubSubheading
-      {Software Engineer II - Agent Experience Team}{Feb 2021 - Oct 2022}
-      \resumeItemListStart
-        \resumeItem {Modernized multiple legacy core business processes to adopt new CI/CD processeses and adopt failover strategies across multiple regions. Upskilled myself in Jenkins, Terraform, and AWS services.}
-        \resumeItem {Contributed to architecting and delivering OCR 2.0 - a rework of a core business process that handles inbound faxes from veterinarians. The deliverable increased processing speed of inbound faxes by 8x and simplified a complex multi-step process to a single process.}
-        \resumeItem {Designed a React.JS application that integrated with Oracle Service Cloud CRM to manage prescription and authorizations. Implemented a solution that eventually reduced the average handle time of relevant interactions from an estimated average of 2.5 minutes to 40 seconds. }
-        \resumeItem {Managed deployments for the Oracle Service Cloud Team; became a subject matter expert in the team's testing processes to validate and coordinate releases.}
-      \resumeItemListEnd
-%-------------------------------------------
+\resumeSubSubheading
+{Software Engineer I--II - Agent Experience Team}{Jun 2020 -- Oct 2022}
+\resumeItemListStart
+\resumeItem {Designed and built a React application inside Oracle Service Cloud for managing prescriptions and authorizations, cutting average handle time on those interactions by \textasciitilde73\% (from roughly 2.5 minutes to 40 seconds).}
+\resumeItem {Co-architected OCR 2.0, a rebuild of the pipeline that processes inbound veterinarian faxes, speeding processing 8x and collapsing a multi-step workflow into a single process.}
+\resumeItem {Modernized several legacy core business processes onto CI/CD pipelines with multi-region AWS failover, using Jenkins and Terraform.}
+\resumeItemListEnd
 
-    \resumeSubSubheading
-      {Software Engineer I - Agent Experience Team}{Jun 2020 - Feb 2021}
-      \resumeItemListStart
-        \resumeItem {Maintained business processes to support Customer Service Tech.}
-        \resumeItem {Delivered "Dynamic Message Banners", a feature that integrated with Oracle Service Cloud to deliver broadcasts and announcements to customer service agents in real-time in an outlook-like interface.}
-      \resumeItemListEnd
+% \resumeSubheading
+% {Johns Hopkins Applied Physics Laboratory}{Laurel, MD}
+% {Software Engineering Intern}{Jun 2019 -- Aug 2019}
+% \resumeItemListStart
+% \resumeItem {Created a responsive, interactive, and configurable dashboard to display complex health data.}
+% \resumeItem {Used front-end technologies and libraries such as React.JS, Material-UI, and Plotly.JS; Backend used Java, Hibernate, and Spring.}
+% \resumeItemListEnd
 
-
-    \resumeSubheading
-      {Johns Hopkins Applied Physics Laboratory}{Laurel, MD}
-      {Software Engineering Intern}{Jun 2019 -- Aug 2019}
-      \resumeItemListStart
-        \resumeItem {Created a responsive, interactive, and configurable dashboard to display complex health data.}
-        \resumeItem {Used front-end technologies and libraries such as React.JS, Material-UI, and Plotly.JS; Backend used Java, Hibernate, and Spring.}
-    \resumeItemListEnd
-  \resumeSubHeadingListEnd
-
+\resumeSubHeadingListEnd
 %
 %-----------PROGRAMMING SKILLS-----------
 \section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Languages}{: JavaScript, PHP, Java, Python, HTML 5, CSS} \\
-     \textbf{Frameworks}{: React, Node.js, Next.JS, Tailwind CSS, JUnit, Material-UI} \\
-     \textbf{Developer Tools}{: Git, Docker, Jenkins, VS Code, IntelliJ} \\
-     \textbf{DevOps}{: AWS, Terraform, Serverless, Jest, CI/CD, Cypress}
+\begin{itemize}[leftmargin=0.15in, label={}]
+    \small{
+    \item{
+        \textbf{Languages}{: TypeScript, JavaScript, Java 21, HTML5, CSS} \\
+        \textbf{Frontend}{: React, Next.js, Vite, Tailwind CSS, SWR, Storybook, Auth.js} \\
+        \textbf{Testing}{: Vitest, React Testing Library, Playwright, Chromatic, Jest, Cypress, JUnit} \\
+        \textbf{Backend \& Data}{: Node.js, Spring Boot, Kafka, WebSockets, Server-Sent Events, Okta OAuth, PostgreSQL, DynamoDB, Valkey} \\        \textbf{AWS}{: EKS, Lambda, S3, SQS, SNS, API Gateway, AppSync, CloudWatch, Secrets Manager} \\
+        \textbf{DevOps}{: Kubernetes, Helm, Docker, Terraform, Jenkins, GitHub Actions, Dynatrace}
     }}
- \end{itemize}
-
+\end{itemize}
 %-----------PROJECTS-----------
-\section{Projects}
-\resumeSubHeadingListStart
-  \resumeProjectHeading
-    {\textbf{2048} $|$ \emph{Swift, Firebase, Git}}{}
-    \resumeItemListStart
-      \resumeItem {Built an iOS app derivative of 2048, a matching game to combine tiles in multiples of 2.}
-      \resumeItem {Features generalized board sizes, along with traditional 4x4 board size, user login, persistent scores, and score leaderboards.}
-    \resumeItemListEnd
-  \resumeProjectHeading
-      {\textbf{Spyfall} $|$ \emph{React.JS, Typescript, Node.JS, Express.JS, Socket.IO}}{}
-      \resumeItemListStart
-        \resumeItem {Created an online version of tabletop game, Spyfall, featuring rooms, invite codes, and custom locations.}
-      \resumeItemListEnd
-\resumeSubHeadingListEnd
+% \section{Projects}
+% \resumeSubHeadingListStart
+% \resumeProjectHeading
+% {\textbf{2048} $|$ \emph{Swift, Firebase, Git}}{}
+% \resumeItemListStart
+% \resumeItem {Built an iOS app derivative of 2048, a matching game to combine tiles in multiples of 2.}
+% \resumeItem {Features generalized board sizes, along with traditional 4x4 board size, user login, persistent scores, and score leaderboards.}
+% \resumeItemListEnd
+% \resumeProjectHeading
+% {\textbf{Spyfall} $|$ \emph{React.JS, Typescript, Node.JS, Express.JS, Socket.IO}}{}
+% \resumeItemListStart
+% \resumeItem {Created an online version of tabletop game, Spyfall, featuring rooms, invite codes, and custom locations.}
+% \resumeItemListEnd
+% \resumeSubHeadingListEnd
 
 %-----------EDUCATION-----------
 \section{Education}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {University of Maryland}{College Park, MD}
-      {Bachelor of Science in Computer Science, Minor in Mathematics}{Aug 2016 -- May 2020}
-      \resumeItemListStart
-        \resumeItem {GPA: 3.6/4.0}
-      \resumeItemListEnd
-  \resumeSubHeadingListEnd
+\resumeSubHeadingListStart
+\resumeSubheading
+{University of Maryland}{College Park, MD}
+{Bachelor of Science in Computer Science, Minor in Mathematics}{Aug 2016 -- May 2020}
+% \resumeItemListStart
+% \resumeItem {GPA: 3.6/4.0}
+% \resumeItemListEnd
+\resumeSubHeadingListEnd
 
 %-------------------------------------------
 \end{document}
